@@ -11,8 +11,8 @@ Archive and reference repository for BELL SYSTEM sewer odor diagnosis and treatm
 
 ## Contact
 
-- Phone: [0528913062](tel:+971528913062)
-- WhatsApp: [Contact BELL SYSTEM](https://wa.me/971528913062)
+- Phone: [055 955 0350](tel:+971559550350)
+- WhatsApp: [Contact BELL SYSTEM](https://wa.me/971559550350)
 - [2GIS business listing](https://2gis.ae/ar/sharjah/firm/70000001097609823)
 
 ## Repository structure
