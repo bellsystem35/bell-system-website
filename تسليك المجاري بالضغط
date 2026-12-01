@@ -7,8 +7,8 @@
       phoneConversionLabel: "PHONE_CONVERSION_LABEL",
       whatsappConversionLabel: "WHATSAPP_CONVERSION_LABEL",
       cooldownSeconds: 45,
-      businessPhone: "+971528913062",
-      whatsappPhone: "971528913062"
+      businessPhone: "+971559550350",
+      whatsappPhone: "971559550350"
     };
 
     (function(){
@@ -165,9 +165,9 @@
 
 <!-- TOP BAR -->
 <div style="background: linear-gradient(90deg,#020617,#0f766e,#020617); color: #fff; text-align: center; padding: 12px 14px; font-size: 14px; font-weight: 900;">⭐ BELL SYSTEM في الشارقة • تسليك مجاري بالضغط • فتح انسداد الحمامات والمطابخ • عروض وخصومات •
-<a style="color: #fde68a; text-decoration: none; font-weight: 900;" href="tel:+971528913062">📞 052 891 3062</a>
+<a style="color: #fde68a; text-decoration: none; font-weight: 900;" href="tel:+971559550350">📞 055 955 0350</a>
 |
-<a style="color: #fde68a; text-decoration: none; font-weight: 900;" href="https://wa.me/971528913062?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة" target="_blank" rel="noopener">💬 واتساب مباشر</a></div>
+<a style="color: #fde68a; text-decoration: none; font-weight: 900;" href="https://wa.me/971559550350?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة" target="_blank" rel="noopener">💬 واتساب مباشر</a></div>
 <!-- HEADER -->
 
 <header style="position: sticky; top: 0; z-index: 9999; background: rgba(255,255,255,.96); border-bottom: 1px solid #e2e8f0; box-shadow: 0 12px 34px rgba(15,23,42,.08);">
@@ -186,8 +186,8 @@
 <a style="color: #0f2740; text-decoration: none; font-size: 14px; font-weight: 900; padding: 9px 12px; border-radius: 999px; background: #ecfeff;" href="#areas">المناطق</a>
 <a style="color: #0f2740; text-decoration: none; font-size: 14px; font-weight: 900; padding: 9px 12px; border-radius: 999px; background: #ecfeff;" href="#articles">المقالات</a>
 <a style="color: #0f2740; text-decoration: none; font-size: 14px; font-weight: 900; padding: 9px 12px; border-radius: 999px; background: #ecfeff;" href="#contact">تواصل</a></nav>
-<div style="display: flex; gap: 8px; flex-wrap: wrap;"><a style="background: #b91c1c; color: #fff; text-decoration: none; padding: 11px 16px; border-radius: 999px; font-weight: 900;" href="tel:+971528913062">📞 اتصال</a>
-<a style="background: #16a34a; color: #fff; text-decoration: none; padding: 11px 16px; border-radius: 999px; font-weight: 900;" href="https://wa.me/971528913062?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة" target="_blank" rel="noopener">💬 واتساب</a></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap;"><a style="background: #b91c1c; color: #fff; text-decoration: none; padding: 11px 16px; border-radius: 999px; font-weight: 900;" href="tel:+971559550350">📞 اتصال</a>
+<a style="background: #16a34a; color: #fff; text-decoration: none; padding: 11px 16px; border-radius: 999px; font-weight: 900;" href="https://wa.me/971559550350?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة" target="_blank" rel="noopener">💬 واتساب</a></div>
 </div>
 </header><!-- HERO -->
 
@@ -205,7 +205,7 @@
 <div style="background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); border-radius: 18px; padding: 14px 15px; font-weight: 900;">🍽️ انسداد مطبخ</div>
 <div style="background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); border-radius: 18px; padding: 14px 15px; font-weight: 900;">🕳️ انسداد بالوعة</div>
 </div>
-<div style="display: flex; gap: 11px; flex-wrap: wrap;"><a style="display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#b91c1c,#ef4444); color: #fff; text-decoration: none; padding: 15px 22px; border-radius: 999px; font-weight: 900; box-shadow: 0 15px 34px rgba(0,0,0,.22);" href="tel:+971528913062">📞 اتصال مباشر</a><a style="display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#16a34a,#25d366); color: #fff; text-decoration: none; padding: 15px 22px; border-radius: 999px; font-weight: 900; box-shadow: 0 15px 34px rgba(0,0,0,.22);" href="https://wa.me/971528913062?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة.%0Aالمنطقة:%0Aنوع%20العقار:%0Aالمشكلة:%20بطء%20تصريف%20/%20انسداد%20حمام%20/%20انسداد%20مطبخ%20/%20بالوعة" target="_blank" rel="noopener">💬 واتساب مباشر</a>
+<div style="display: flex; gap: 11px; flex-wrap: wrap;"><a style="display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#b91c1c,#ef4444); color: #fff; text-decoration: none; padding: 15px 22px; border-radius: 999px; font-weight: 900; box-shadow: 0 15px 34px rgba(0,0,0,.22);" href="tel:+971559550350">📞 اتصال مباشر</a><a style="display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#16a34a,#25d366); color: #fff; text-decoration: none; padding: 15px 22px; border-radius: 999px; font-weight: 900; box-shadow: 0 15px 34px rgba(0,0,0,.22);" href="https://wa.me/971559550350?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة.%0Aالمنطقة:%0Aنوع%20العقار:%0Aالمشكلة:%20بطء%20تصريف%20/%20انسداد%20حمام%20/%20انسداد%20مطبخ%20/%20بالوعة" target="_blank" rel="noopener">💬 واتساب مباشر</a>
 
 <a style="display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#facc15,#d6a85f); color: #111827; text-decoration: none; padding: 15px 22px; border-radius: 999px; font-weight: 900; box-shadow: 0 15px 34px rgba(0,0,0,.22);" href="#offers">🔥 عرض 20%</a>
 
@@ -267,7 +267,7 @@
 <div style="font-size: 20px; font-weight: 900; margin-top: 8px; color: #fff;">خصم مباشر</div>
 <p style="margin: 12px 0 0; color: #dbeafe; font-weight: 800;">على خدمة تسليك المجاري حسب الحالة والمنطقة والتوفر.</p>
 
-<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 18px;"><a style="display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#b91c1c,#ef4444); color: #fff; text-decoration: none; padding: 14px 20px; border-radius: 999px; font-weight: 900; box-shadow: 0 14px 32px rgba(0,0,0,.22);" href="tel:+971528913062">📞 اطلب العرض</a><a style="display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#16a34a,#25d366); color: #fff; text-decoration: none; padding: 14px 20px; border-radius: 999px; font-weight: 900; box-shadow: 0 14px 32px rgba(0,0,0,.22);" href="https://wa.me/971528913062?text=السلام%20عليكم،%20أريد%20الحصول%20على%20عرض%20تسليك%20المجاري%2020%25%20في%20الشارقة.%0Aالمنطقة:%0Aنوع%20العقار:%0Aالمشكلة:%20بطء%20تصريف%20/%20انسداد%20حمام%20/%20انسداد%20مطبخ%20/%20بالوعة" target="_blank" rel="noopener">💬 واتساب الخصم</a>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 18px;"><a style="display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#b91c1c,#ef4444); color: #fff; text-decoration: none; padding: 14px 20px; border-radius: 999px; font-weight: 900; box-shadow: 0 14px 32px rgba(0,0,0,.22);" href="tel:+971559550350">📞 اطلب العرض</a><a style="display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#16a34a,#25d366); color: #fff; text-decoration: none; padding: 14px 20px; border-radius: 999px; font-weight: 900; box-shadow: 0 14px 32px rgba(0,0,0,.22);" href="https://wa.me/971559550350?text=السلام%20عليكم،%20أريد%20الحصول%20على%20عرض%20تسليك%20المجاري%2020%25%20في%20الشارقة.%0Aالمنطقة:%0Aنوع%20العقار:%0Aالمشكلة:%20بطء%20تصريف%20/%20انسداد%20حمام%20/%20انسداد%20مطبخ%20/%20بالوعة" target="_blank" rel="noopener">💬 واتساب الخصم</a>
 
 </div>
 </div>
@@ -291,7 +291,7 @@
 </article></div>
 <div style="margin-top: 22px; background: #fff7ed; border: 1px solid #fed7aa; border-right: 6px solid #f59e0b; color: #7c2d12; border-radius: 22px; padding: 18px; display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 14px; align-items: center;">
 <div style="font-weight: 900; line-height: 1.9;">⚠️ العروض قد تختلف حسب نوع الخدمة، المنطقة، حجم المشكلة، ووقت الطلب. للحصول على الخصم، يرجى ذكر اسم العرض أو نسبة الخصم عند التواصل.</div>
-<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-start;"><a style="background: #020617; color: #fff; text-decoration: none; border-radius: 999px; padding: 13px 18px; font-weight: 900;" href="https://bellsystem35.com/%d8%a7%d9%84%d8%b9%d8%b1%d9%88%d8%b6-%d9%88%d8%a7%d9%84%d8%aa%d8%ae%d9%81%d9%8a%d8%b6%d8%a7%d8%aa/">🔥 فتح صفحة العروض</a><a style="background: #16a34a; color: #fff; text-decoration: none; border-radius: 999px; padding: 13px 18px; font-weight: 900;" href="https://wa.me/971528913062?text=السلام%20عليكم،%20أريد%20معرفة%20أفضل%20عرض%20متاح%20لخدمة%20تسليك%20مجاري%20في%20الشارقة.%0Aالمنطقة:%0Aنوع%20المشكلة:" target="_blank" rel="noopener">💬 اسأل عن أفضل عرض</a>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-start;"><a style="background: #020617; color: #fff; text-decoration: none; border-radius: 999px; padding: 13px 18px; font-weight: 900;" href="https://bellsystem35.com/%d8%a7%d9%84%d8%b9%d8%b1%d9%88%d8%b6-%d9%88%d8%a7%d9%84%d8%aa%d8%ae%d9%81%d9%8a%d8%b6%d8%a7%d8%aa/">🔥 فتح صفحة العروض</a><a style="background: #16a34a; color: #fff; text-decoration: none; border-radius: 999px; padding: 13px 18px; font-weight: 900;" href="https://wa.me/971559550350?text=السلام%20عليكم،%20أريد%20معرفة%20أفضل%20عرض%20متاح%20لخدمة%20تسليك%20مجاري%20في%20الشارقة.%0Aالمنطقة:%0Aنوع%20المشكلة:" target="_blank" rel="noopener">💬 اسأل عن أفضل عرض</a>
 
 </div>
 </div>
@@ -513,7 +513,7 @@
 <p style="margin: 12px 0 0; color: #475569; font-weight: 800;">يساعد الكود على تقليل تكرار احتساب نفس الإجراء داخل الصفحة خلال فترة قصيرة، لكنه لا يمنع كل النقرات غير الصالحة من مصدر الإعلان نفسه.</p>
 
 </details><details style="background: #fff; border: 1px solid #dbeafe; border-radius: 22px; padding: 18px; box-shadow: 0 10px 26px rgba(15,23,42,.06);"><summary style="cursor: pointer; color: #020617; font-size: 17px; font-weight: 900;">كيف أتواصل مع BELL SYSTEM؟</summary>
-<p style="margin: 12px 0 0; color: #475569; font-weight: 800;">يمكنك الاتصال على 0528913062 أو إرسال المنطقة ونوع المشكلة عبر واتساب ليتم تحديد الخدمة المناسبة.</p>
+<p style="margin: 12px 0 0; color: #475569; font-weight: 800;">يمكنك الاتصال على 0559550350 أو إرسال المنطقة ونوع المشكلة عبر واتساب ليتم تحديد الخدمة المناسبة.</p>
 
 </details></div>
 </div>
@@ -525,8 +525,8 @@
 <h2 style="margin: 0 0 12px; color: #fff; font-size: clamp(30px,4vw,42px); font-weight: 900;">تواصل الآن مع BELL SYSTEM</h2>
 <p style="color: #e2e8f0; font-weight: 800;">أرسل المنطقة ونوع المشكلة ليتم تحديد الخدمة المناسبة: تسليك، شفط، تنظيف بالوعات، روائح، صيانة أو طوارئ.</p>
 
-<div style="display: grid; gap: 10px; margin-top: 18px;"><a style="background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 13px 15px; color: #fff; font-weight: 900; text-decoration: none;" href="tel:+971528913062">📞 الهاتف: 052 891 3062</a>
-<a style="background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 13px 15px; color: #fff; font-weight: 900; text-decoration: none;" href="https://wa.me/971528913062?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة.%0Aالمنطقة:%0Aنوع%20المشكلة:" target="_blank" rel="noopener">💬 واتساب مباشر</a>
+<div style="display: grid; gap: 10px; margin-top: 18px;"><a style="background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 13px 15px; color: #fff; font-weight: 900; text-decoration: none;" href="tel:+971559550350">📞 الهاتف: 055 955 0350</a>
+<a style="background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 13px 15px; color: #fff; font-weight: 900; text-decoration: none;" href="https://wa.me/971559550350?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة.%0Aالمنطقة:%0Aنوع%20المشكلة:" target="_blank" rel="noopener">💬 واتساب مباشر</a>
 <a style="background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 13px 15px; color: #fff; font-weight: 900; text-decoration: none;" href="https://maps.app.goo.gl/gVnEnegbrcvJNBu39" target="_blank" rel="noopener">📍 فتح الموقع على Google Maps</a>
 <a style="background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 13px 15px; color: #fff; font-weight: 900; text-decoration: none;" href="https://2gis.ae/ar/sharjah/firm/70000001097609823" target="_blank" rel="noopener">🗺️ فتح النشاط على 2GIS</a></div>
 </div>
@@ -541,7 +541,7 @@
 🗺️ فتح النشاط على 2GIS
 </a>
 
-<a style="background: #16a34a; color: #fff; border-radius: 18px; padding: 14px 16px; text-decoration: none; font-weight: 900;" href="https://wa.me/971528913062?text=السلام%20عليكم،%20أريد%20إرسال%20الموقع%20لخدمة%20تسليك%20مجاري%20في%20الشارقة" target="_blank" rel="noopener">
+<a style="background: #16a34a; color: #fff; border-radius: 18px; padding: 14px 16px; text-decoration: none; font-weight: 900;" href="https://wa.me/971559550350?text=السلام%20عليكم،%20أريد%20إرسال%20الموقع%20لخدمة%20تسليك%20مجاري%20في%20الشارقة" target="_blank" rel="noopener">
 💬 إرسال موقعي عبر واتساب
 </a>
 
@@ -551,14 +551,14 @@
 </section><!-- FOOTER -->
 
 <footer style="background: linear-gradient(90deg,#020617,#0f766e,#020617); color: #fff; padding: 26px 0; text-align: center; font-weight: 800;">
-<div style="width: min(1240px,94%); margin: auto;"><strong style="color: #fde68a;">BELL SYSTEM</strong> في الشارقة • تسليك مجاري • شفط مجاري • تنظيف بالوعات • معالجة روائح • صيانة صرف صحي • واتساب: 052 891 3062</div>
+<div style="width: min(1240px,94%); margin: auto;"><strong style="color: #fde68a;">BELL SYSTEM</strong> في الشارقة • تسليك مجاري • شفط مجاري • تنظيف بالوعات • معالجة روائح • صيانة صرف صحي • واتساب: 055 955 0350</div>
 </footer><!-- FIXED DESKTOP BUTTONS -->
-<div style="position: fixed; left: 18px; bottom: 92px; z-index: 99999; display: grid; gap: 10px;"><a style="width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 24px; background: linear-gradient(135deg,#b91c1c,#ef4444); box-shadow: 0 18px 44px rgba(15,23,42,.25); border: 2px solid rgba(255,255,255,.9); text-decoration: none;" href="tel:+971528913062" aria-label="اتصال مباشر">📞</a>
-<a style="width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 24px; background: linear-gradient(135deg,#16a34a,#25d366); box-shadow: 0 18px 44px rgba(15,23,42,.25); border: 2px solid rgba(255,255,255,.9); text-decoration: none;" href="https://wa.me/971528913062?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة" target="_blank" rel="noopener" aria-label="واتساب مباشر">💬</a>
+<div style="position: fixed; left: 18px; bottom: 92px; z-index: 99999; display: grid; gap: 10px;"><a style="width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 24px; background: linear-gradient(135deg,#b91c1c,#ef4444); box-shadow: 0 18px 44px rgba(15,23,42,.25); border: 2px solid rgba(255,255,255,.9); text-decoration: none;" href="tel:+971559550350" aria-label="اتصال مباشر">📞</a>
+<a style="width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 24px; background: linear-gradient(135deg,#16a34a,#25d366); box-shadow: 0 18px 44px rgba(15,23,42,.25); border: 2px solid rgba(255,255,255,.9); text-decoration: none;" href="https://wa.me/971559550350?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة" target="_blank" rel="noopener" aria-label="واتساب مباشر">💬</a>
 <a style="width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 24px; background: linear-gradient(135deg,#0f766e,#14b8a6); box-shadow: 0 18px 44px rgba(15,23,42,.25); border: 2px solid rgba(255,255,255,.9); text-decoration: none;" href="https://maps.app.goo.gl/gVnEnegbrcvJNBu39" target="_blank" rel="noopener" aria-label="خريطة">📍</a></div>
 <!-- FIXED MOBILE BAR -->
-<div style="position: fixed; right: 0; left: 0; bottom: 0; z-index: 999999; display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; padding: 9px; background: rgba(2,6,23,.96); box-shadow: 0 -14px 40px rgba(15,23,42,.36);"><a style="color: #fff; text-align: center; padding: 12px 8px; border-radius: 14px; font-weight: 900; font-size: 13px; background: #b91c1c; text-decoration: none;" href="tel:+971528913062">📞 اتصال</a>
-<a style="color: #fff; text-align: center; padding: 12px 8px; border-radius: 14px; font-weight: 900; font-size: 13px; background: #16a34a; text-decoration: none;" href="https://wa.me/971528913062?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة" target="_blank" rel="noopener">💬 واتساب</a>
+<div style="position: fixed; right: 0; left: 0; bottom: 0; z-index: 999999; display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; padding: 9px; background: rgba(2,6,23,.96); box-shadow: 0 -14px 40px rgba(15,23,42,.36);"><a style="color: #fff; text-align: center; padding: 12px 8px; border-radius: 14px; font-weight: 900; font-size: 13px; background: #b91c1c; text-decoration: none;" href="tel:+971559550350">📞 اتصال</a>
+<a style="color: #fff; text-align: center; padding: 12px 8px; border-radius: 14px; font-weight: 900; font-size: 13px; background: #16a34a; text-decoration: none;" href="https://wa.me/971559550350?text=السلام%20عليكم،%20أريد%20خدمة%20تسليك%20مجاري%20في%20الشارقة" target="_blank" rel="noopener">💬 واتساب</a>
 <a style="color: #111827; text-align: center; padding: 12px 8px; border-radius: 14px; font-weight: 900; font-size: 13px; background: #facc15; text-decoration: none;" href="#offers">🔥 العرض</a></div>
 <!-- SCHEMA -->
 <script type="application/ld+json">
@@ -570,7 +570,7 @@
         "@id":"https://bellsystem35.com/#organization",
         "name":"BELL SYSTEM",
         "url":"https://bellsystem35.com/",
-        "telephone":"+971528913062",
+        "telephone":"+971559550350",
         "email":"info@bellsystem35.com",
         "sameAs":[
           "https://maps.app.goo.gl/gVnEnegbrcvJNBu39",
@@ -582,7 +582,7 @@
         "@id":"https://bellsystem35.com/#localbusiness",
         "name":"BELL SYSTEM",
         "url":"https://bellsystem35.com/",
-        "telephone":"+971528913062",
+        "telephone":"+971559550350",
         "priceRange":"$$",
         "address":{
           "@type":"PostalAddress",
@@ -708,7 +708,7 @@
             "name":"كيف أتواصل مع BELL SYSTEM؟",
             "acceptedAnswer":{
               "@type":"Answer",
-              "text":"يمكن التواصل عبر الاتصال على 0528913062 أو عبر واتساب مع إرسال المنطقة ونوع المشكلة."
+              "text":"يمكن التواصل عبر الاتصال على 0559550350 أو عبر واتساب مع إرسال المنطقة ونوع المشكلة."
             }
           }
         ]
